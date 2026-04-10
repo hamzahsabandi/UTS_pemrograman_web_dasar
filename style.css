@@ -1,0 +1,106 @@
+:root {
+    --primary: #0f172a;
+    --accent: #f59e0b;
+    --light: #f8fafc;
+    --text: #334155;
+    --danger: #ef4444;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background-color: var(--light);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* CPMK-1 & CPMK-2: Header & Nav */
+header {
+    background: linear-gradient(135deg, var(--primary) 0%, #1e293b 100%);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+header h1 span { color: var(--accent); }
+
+nav {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    sticky; top: 0; z-index: 1000;
+}
+
+nav ul {
+    display: flex; justify-content: center;
+    list-style: none; padding: 15px; margin: 0;
+}
+
+nav ul li a {
+    text-decoration: none; color: var(--primary);
+    font-weight: 600; margin: 0 20px; transition: 0.3s;
+}
+
+nav ul li a:hover { color: var(--accent); }
+
+/* CPMK-2: Flexbox Layout */
+.news-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 40px 10%;
+    justify-content: center;
+}
+
+.news-card {
+    background: white;
+    width: 320px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.news-card:hover { transform: translateY(-10px); }
+
+.news-card img {
+    width: 100%; height: 200px; object-fit: cover;
+}
+
+.card-body { padding: 20px; flex-grow: 1; }
+.category-badge {
+    background: var(--accent); color: white;
+    font-size: 10px; padding: 4px 10px; border-radius: 20px;
+}
+
+.btn-delete {
+    background: var(--danger); color: white; border: none;
+    padding: 10px; cursor: pointer; width: 100%; font-weight: bold;
+}
+
+/* CPMK-2: Media Query 768px */
+@media (max-width: 768px) {
+    .news-grid { flex-direction: column; align-items: center; }
+    .news-card { width: 95%; }
+}
+
+/* Form Styling */
+.form-container { background: #e2e8f0; padding: 60px 20px; }
+.form-card {
+    max-width: 500px; margin: auto; background: white;
+    padding: 40px; border-radius: 20px;
+}
+
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; font-weight: bold; margin-bottom: 8px; }
+input, select {
+    width: 100%; padding: 12px; border: 2px solid #e2e8f0;
+    border-radius: 8px; box-sizing: border-box;
+}
+
+.error-msg { color: var(--danger); font-size: 12px; display: block; margin-top: 5px; }
+.btn-primary {
+    background: var(--primary); color: white; border: none;
+    width: 100%; padding: 15px; border-radius: 8px; cursor: pointer; font-size: 16px;
+}

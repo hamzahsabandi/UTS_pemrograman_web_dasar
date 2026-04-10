@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamzah Sa'bandi | GlobalNews 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>GlobalNews <span>2026</span></h1>
+            <p>Portal Berita Informasi Terbaru </p>
+            <p>Navigasi Cerdas di Era Informasi Digital</p>
+        </div>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#news-section">Eksplorasi</a></li>
+            <li><a href="#submission-form">Kontribusi</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="news-section">
+            <h2 class="section-title">Berita Terhangat</h2>
+            <div id="news-container" class="news-grid">
+                </div>
+        </section>
+
+        <section id="submission-form" class="form-container">
+            <div class="form-card">
+                <h2>Kirim Artikel Anda</h2>
+                <p>Bagikan perspektif Anda kepada dunia.</p>
+                
+                <form id="articleForm" novalidate>
+                    <div class="input-group">
+                        <label>Nama Penulis (Text)</label>
+                        <input type="text" id="author" placeholder="Nama lengkap Anda...">
+                        <small class="error-msg" id="err-author"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Korespondensi (Email)</label>
+                        <input type="email" id="email" placeholder="contoh@varta.com">
+                        <small class="error-msg" id="err-email"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Kategori Berita (Select)</label>
+                        <select id="category">
+                            <option value="Teknologi">Teknologi</option>
+                            <option value="Kesehatan">Kesehatan</option>
+                            <option value="Politik">Politik</option>
+                            <option value="Olahraga">Olahraga</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Target Donasi Artikel - Rp (Number)</label>
+                        <input type="number" id="donation" placeholder="Minimal 1000">
+                        <small class="error-msg" id="err-donation"></small>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Tipe Publikasi (Radio/Checkbox)</label>
+                        <div class="radio-wrap">
+                            <input type="radio" name="pubType" value="Eksklusif" checked> <span>Eksklusif</span>
+                            <input type="radio" name="pubType" value="Umum"> <span>Umum</span>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Publikasikan Sekarang</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GlobalNews Portal. Pemrograman Web Dasar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
